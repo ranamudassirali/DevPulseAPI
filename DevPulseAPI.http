@@ -1,0 +1,6 @@
+@DevPulseAPI_HostAddress = http://localhost:5064
+
+GET {{DevPulseAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
